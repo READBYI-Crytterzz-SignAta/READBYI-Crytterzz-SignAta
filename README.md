@@ -1,5 +1,4 @@
 ![](https://files.catbox.moe/tga70y.png)
-![](https://files.catbox.moe/t3ozh9.png)
 # Interaction Status' .ᐟ
 
 VRChat / PonyTown / Discord
