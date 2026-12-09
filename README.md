@@ -1,19 +1,24 @@
 ![](https://files.catbox.moe/u23rmn.png)
-# Interaction Status' .ᐟ
+<p align="center"> 
+" I told the stars about you last night ~ "
 
-VRChat / PonyTown / Discord
+ㅤ
+#
+<p align="center"> Interaction Status' .ᐟ
+
+<p align="center">VRChat / PonyTown / Discord
                                                                                                
-🔵/🟢/🟢online .◞ C+H freely / OTI ── okay to interact!! free to join & DM. .◞ Quick replies.
+<p align="center">🔵/🟢/🟢online .◞ C+H freely / OTI ── okay to interact!! free to join & DM. .◞ Quick replies.
 
-🟠/🟠/🟡idle .◞ W2I / IWEC, ask/request to join !! .◞ Slower replies.
+<p align="center">🟠/🟠/🟡idle .◞ W2I / IWEC, ask/request to join !! .◞ Slower replies.
 
-🔴/🔴/🔴DND  .◞ DNI .◞ No replies. .
+<p align="center">🔴/🔴/🔴DND  .◞ DNI .◞ No replies. .
 
 #
 
-! This GitHub is currently under construction !
+<p align="center">! This GitHub is currently under construction !
 
-please bare with me ^ ^
+<p align="center">please bare with me ^ ^
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31kc6ipqzmme6rww4jnkisuimwzy&redirect=true">
